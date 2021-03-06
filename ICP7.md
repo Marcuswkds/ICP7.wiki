@@ -1,58 +1,42 @@
-In Class Programming for Clustering using KMeans and Dimension reduction using PCA.
+In Class Programming for NLTK libraries, multiple techniques such as stemming, tokenization, n-grams, lemmatization, named entity recognition, and parts of speech tagging.
 
 Marcus Wong Ken Ji
 
-2/26/2021
+3/6/2021
 
-Description of ICP: Learning and implementing Clustering techniques using KMeans, elbow method, Dimension reduction using PCA, and determining if it affects the Silhouette score.
+Description of ICP: Learning and using NLTK libraries, observing accuracy with different classifiers and vectorizers, using multiple techniques such as stemming, tokenization, n-grams, lemmatization, named entity recognition, and parts of speech tagging.
 
-# Question 1 Code.
+# Question 1.
 
-![image](https://user-images.githubusercontent.com/72952948/109375949-94109e80-7886-11eb-8a5b-625a06e10601.png)
+I begin by running the text_classification.py to get the initial accuracy using the Naives Bayes method and obtained an accuracy score of 0.7738980350504514.Then, I imported the LinearSVC method from the sklearn.svm library and changed the the MultinomialNB classifier with LinearSVC and obtained an accuracy of 0.8531598513011153. Then, I set the TfidfVectorizer ngram_range argument to (1,2) in order to use Bigrams to obtain my second accuracy score of 0.8574083908656399. Lastly I added the tfidf vectorizer argument stop_words='english' and obtained my third accuracy score of 0.8562134891131173. I observed that the accuracy increased when I changed the classifier and ngram range, but decreased when I added the stop_words argument.
 
-I begin by importing the appropriate modules and reading the CC.csv file. Then, I checked the dataset for null values and output each column and the null value count. I then replaced all null values of those columns with the mean value. Next, I applied the KMeans method and set the number clusters to 3. Lastly, I plotted the graph for the Elbow Method and outputted the Silhouette score.
+text_classification code and accuracy score.
 
-Elbow Method graph for Q1.
+![image](https://user-images.githubusercontent.com/72952948/110197606-4fe74600-7e12-11eb-9de5-daa83de1942f.png)
 
-![image](https://user-images.githubusercontent.com/72952948/109376077-97585a00-7887-11eb-9223-83a5db3be2df.png)
+Q1(a) code and accuracy score.
 
-Null value data and the Silhouette score for Q1.
+![image](https://user-images.githubusercontent.com/72952948/110197542-d4859480-7e11-11eb-9fe8-fb2a1efa0143.png)
 
-![image](https://user-images.githubusercontent.com/72952948/109376100-c40c7180-7887-11eb-99ad-f30c98ff8208.png)
+Q1(b) code and accuracy score.
 
-# Question 2 Code.
+![image](https://user-images.githubusercontent.com/72952948/110197568-0a2a7d80-7e12-11eb-91e7-f74a32eb6dd3.png)
 
-![image](https://user-images.githubusercontent.com/72952948/109376125-fd44e180-7887-11eb-80a6-bddb8c3f8664.png)
-![image](https://user-images.githubusercontent.com/72952948/109376139-18175600-7888-11eb-9057-f295ec137a34.png)
+Q1(c) code and accuracy score.
 
-For Question 2, I began by importing the appropriate modules and reading the CC.csv file. I repeated most of the steps in question 1 but applied a scaling method in order to obtain a new Silhouette score that is lower than in Q1, due to the fact that the clusters are now closer to each other compared to Question 1.
+![image](https://user-images.githubusercontent.com/72952948/110197601-3b0ab280-7e12-11eb-904c-7a4ecc7a33a8.png)
 
-Elbow Method graph for Q2
+# Question 2.
 
-![image](https://user-images.githubusercontent.com/72952948/109376239-cfac6800-7888-11eb-81d5-0357fc88fc62.png)
+For Question 2, I began by immporting packages for web scraping and modules from nltk. Then, I scraped information from the given webpage and parsed that information from the webpage content. Next, I extracted the text from the parsed webpage content and opened a .txt file named "input.txt" in order to write in it. After that, I implemented several methods such as tokenization, parts of speech, stemming, lemmatization, trigrams, and named entity recognition and saved that information into the "input.txt" file.
 
-Silhouette score for Q2
+Question 2 Code.
 
-![image](https://user-images.githubusercontent.com/72952948/109376267-f9fe2580-7888-11eb-9406-8b18593ce695.png)
+![image](https://user-images.githubusercontent.com/72952948/110197816-b882f280-7e13-11eb-9ccb-9319ced2c21e.png)
+![image](https://user-images.githubusercontent.com/72952948/110197841-d0f30d00-7e13-11eb-929c-6e20d6f955ea.png)
+![image](https://user-images.githubusercontent.com/72952948/110197855-e0725600-7e13-11eb-9724-8cf282acd452.png)
 
-# Question 3 Code.
 
-![image](https://user-images.githubusercontent.com/72952948/109376321-4ba6b000-7889-11eb-9093-3a6a688e53cf.png)
-![image](https://user-images.githubusercontent.com/72952948/109376333-611bda00-7889-11eb-959d-ee160582a4c2.png)
-
-For Question 3, I repeated most of the steps from questions 1 and 2, but instead of using just KMeans, I applied PCA to decrease the number of columns and then used the KMeans algorithm on the PCA Result. I then calculated the new Silhouette score for Question 3 and it higher than the Silhouette score in Question 2. 
-
-Elbow Method graph for Q3
-
-![image](https://user-images.githubusercontent.com/72952948/109376476-45650380-788a-11eb-81e1-b9d30730a9ad.png)
-
-Cluster graph for Q3
-
-![image](https://user-images.githubusercontent.com/72952948/109376484-5b72c400-788a-11eb-93e5-cbee6039f8b8.png)
-
-Silhouette Score for Q3
-
-![image](https://user-images.githubusercontent.com/72952948/109376498-77766580-788a-11eb-9616-13ed457c611b.png)
 
 
 Video Link :https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7f29b9df-8d1d-46d0-b434-acdc005ba063
