@@ -46,12 +46,22 @@ Parts of speech.
 
 Lancaster, Porter and Snowball stemmers.
 
+![image](https://user-images.githubusercontent.com/72952948/110197950-71493180-7e14-11eb-95a6-99eb4c299e80.png)
+
+Lemmatization.
+
+![image](https://user-images.githubusercontent.com/72952948/110197970-9b025880-7e14-11eb-9980-79909dc8695c.png)
+
+Trigrams.
+
+![image](https://user-images.githubusercontent.com/72952948/110197984-b1a8af80-7e14-11eb-91dc-e91ad97dbbaa.png)
+
+Named Entity Recognition.
+
+![image](https://user-images.githubusercontent.com/72952948/110197995-cdac5100-7e14-11eb-86bf-82b21f18d4ef.png)
 
 
-
-
-
-Video Link :https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7f29b9df-8d1d-46d0-b434-acdc005ba063
+Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ce6495da-d199-4298-b8fb-ace3005d36b3
 
 # Conclusion
 
