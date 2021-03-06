@@ -65,5 +65,4 @@ Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ce6495d
 
 # Conclusion
 
-This week I was able to learn about clustering and also different methods to manipulate the Silhouette score of a certain dataset that functions as the accuracy. By completing the three questions I was able to deduce that using the KMeans algorithm alone is not as good as using the KMeans algorithm along with the PCA.
-
+This week I was able to learn about how classifiers can affect the accuracy score of a given source code. I also learned to implement different learning methods on a data set that was scraped from a webpage using modules from NLTK. I learned the definition of each method before implementing them in order to get a better idea of what they do, and why it is important to use them.
