@@ -36,6 +36,18 @@ Question 2 Code.
 ![image](https://user-images.githubusercontent.com/72952948/110197841-d0f30d00-7e13-11eb-929c-6e20d6f955ea.png)
 ![image](https://user-images.githubusercontent.com/72952948/110197855-e0725600-7e13-11eb-9724-8cf282acd452.png)
 
+Word and Sentence tokens.
+
+![image](https://user-images.githubusercontent.com/72952948/110197909-321ae080-7e14-11eb-867a-55560dfab6f0.png)
+
+Parts of speech.
+
+![image](https://user-images.githubusercontent.com/72952948/110197925-52e33600-7e14-11eb-91cc-5a867f9a550e.png)
+
+Lancaster, Porter and Snowball stemmers.
+
+
+
 
 
 
